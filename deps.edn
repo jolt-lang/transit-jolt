@@ -7,6 +7,6 @@
         ;; (RFC 0008). jolt.transit requires it ahead of data.json.
         io.github.jolt-lang/time
         {:git/url "https://github.com/jolt-lang/time.git"
-         :git/sha "bd367156de787e2886ea50af1ac2a4871f07627c"}}
+         :git/sha "ee6a3d33b74c7aef96ec096c254e5427a8a624c8"}}
  :aliases {:test {:main-opts ["-m" "transit.golden-test"]}}
  :tasks {test "jolt -M:test"}}
